@@ -1,0 +1,20 @@
+﻿id_materia,nombre_materia,semestre,id_paralelo,nombre_paralelo,cupo,docente,aula
+FIS1100,Física I,1,FIS1100-A,A,25,Serrudo,LSIB-1
+FIS1100,Física I,1,FIS1100-B,B,25,Guzmán,LSIB-2
+MAT1100,Álgebra I,1,MAT1100-A,A,30,Quintanilla,LSIB-4
+MAT1101,Cálculo I,1,MAT1101-A,A,30,Ruiz,LSIB-3
+QMC1100,Química General,1,QMC1100-A,A,20,Flores,LAB-Q
+SIS1110,Metodología de la Programación I,1,SIS1110-A,A,30,Mamani,LSIB-5
+SIS1110,Metodología de la Programación I,1,SIS1110-B,B,25,Fernández,LSIB-6
+INF1210,Análisis Discreto,2,INF1210-A,A,30,Condori,LSIB-3
+MAT1102,Cálculo II,2,MAT1102-A,A,30,Ruiz,LSIB-3
+SIS2220,Análisis de Balance,2,SIS2220-A,A,25,Rojas,LSIB-4
+SIS2310,Estructura de Datos,3,SIS2310-A,A,30,Flores,LSIB-5
+SIS2330,Metodología de la Programación III,3,SIS2330-A,A,25,Serrudo,LSIB-2
+SIS2430,Base de Datos I,4,SIS2430-A,A,30,Mamani,LSIB-1
+SIS2430,Base de Datos I,4,SIS2430-B,B,25,Quispe,LSIB-2
+INF3510,Redes Informáticas I,5,INF3510-A,A,25,Ruiz,LSIB-3
+SIS3640,Planificación y Control de la Producción I,6,SIS3640-A,A,20,Guzmán,LSIB-4
+SIS3720,Ingeniería de Sistemas II,7,SIS3720-A,A,25,Fernández,LSIB-5
+SIS3910,Taller de Graduación II,9,SIS3910-A,A,15,Rojas,LSIB-6
+SIS5100,Graduación,10,SIS5100-A,A,10,Tribunal,Auditorio
